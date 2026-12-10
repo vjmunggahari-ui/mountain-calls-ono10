@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #10141f; color: #d8e0f0; font-family: ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace; }
+main { max-width: 1280px; margin: 0 auto; padding: 10px 14px; }
+h1 { margin: 2px 0 8px; font-size: 20px; letter-spacing: 6px; color: #ffd75e; }
+#stage { position: relative; display: flex; gap: 18px; background: #161c2b; border: 1px solid #2c3852; padding: 12px; min-height: 440px; }
+#map { margin: 0; font-size: 20px; line-height: 1.18; letter-spacing: 2px; cursor: pointer; user-select: none; }
+#map span { display: inline-block; width: 1ch; }
+#hud { font-size: 15px; line-height: 1.42; white-space: nowrap; }
+#overlay { position: absolute; inset: 40px 60px auto 60px; background: rgba(13,17,28,.94); border: 1px solid #ffd75e; padding: 26px 34px; font-size: 17px; line-height: 1.55; display: none; }
+#overlay .big { font-size: 34px; letter-spacing: 4px; margin-bottom: 10px; }
+#verbs { margin-top: 10px; display: flex; gap: 8px; flex-wrap: wrap; }
+#verbs button { font: inherit; font-size: 14px; background: #1e2740; color: #d8e0f0; border: 1px solid #3a4a70; padding: 6px 12px; cursor: pointer; }
+#verbs button:hover { background: #2a3860; }
+#foot { color: #8a93a6; font-size: 13px; }

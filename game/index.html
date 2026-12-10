@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cairnlight — an ASCII roguelike of nine regions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>CAIRNLIGHT</h1>
+  <div id="stage">
+    <pre id="map" aria-label="ASCII map"></pre>
+    <div id="hud" aria-label="Quest, pack, intents and log"></div>
+    <div id="overlay"></div>
+  </div>
+  <nav id="verbs">
+    <button data-verb="guard">1 Guard</button>
+    <button data-verb="shove">2 Shove</button>
+    <button data-verb="throw">3 Throw stone</button>
+    <button data-verb="wait">4 Wait</button>
+    <button data-verb="get">g Get gear</button>
+  </nav>
+  <p id="foot">Keyboard turns. Every enemy telegraphs its next move — step out of the red line, guard, shove it into terrain, or throw a stone to interrupt.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
